@@ -1,1 +1,0 @@
-echo "highlight_file";
